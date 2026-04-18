@@ -1,0 +1,9 @@
+- project: pgx
+  contribution: Connection pool drain fix
+  link: "#"
+  date: "2024-09-14"
+
+- project: cobra
+  contribution: Completion for aliased commands
+  link: "#"
+  date: "2024-06-03"

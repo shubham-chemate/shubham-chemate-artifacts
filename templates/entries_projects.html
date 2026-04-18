@@ -1,0 +1,7 @@
+{{define "entries"}}{{range .}}
+        <article class="entry">
+          <h3><a href="{{.Link}}">{{.Name}}</a></h3>
+          <p class="entry-meta">{{join .Tech " · "}}</p>
+          <p>{{.Blurb}}</p>
+        </article>{{end}}
+{{end}}

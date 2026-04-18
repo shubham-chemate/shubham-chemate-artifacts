@@ -1,0 +1,23 @@
+- org: ACME Payments
+  problem: Inherited a batch pipeline that took 4 hours to process daily settlements.
+  subproblems:
+    - Rearchitect to a streaming model with exactly-once delivery
+    - Reduce end-to-end latency under retries and back-pressure
+  duration: 2023 – 2024
+  tech: [Kafka, Postgres, Distributed Systems]
+
+- org: ACME Payments
+  problem: Five different auth implementations across microservices drove most prod incidents.
+  subproblems:
+    - Design a centralized auth service
+    - Cut new-service onboarding from days to hours
+  duration: 2022 – 2023
+  tech: [Go, gRPC, Redis]
+
+- org: ACME Data
+  problem: Onboarding a new external partner took two weeks of engineering time.
+  subproblems:
+    - Multi-tenant ingestion handling 2TB+/day
+    - Schema validation, retries, dead-letter queues
+  duration: 2021 – 2022
+  tech: [Python, Airflow, S3]
