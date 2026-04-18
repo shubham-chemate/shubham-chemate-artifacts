@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Shubham Chemate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="s-projects">
+
+  <header>
+    <nav>
+      <a href="index.html">Work</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="oss.html">OSS</a>
+      <a href="writeups.html">Writeups</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="entries">
+        
+        <article class="entry">
+          <h3><a href="#">dbench</a></h3>
+          <p class="entry-meta">Go · Postgres</p>
+          <p>CLI for benchmarking SQL queries across Postgres, MySQL, and SQLite. Parameterized workloads, p50/p95/p99, comparison reports.</p>
+        </article>
+        <article class="entry">
+          <h3><a href="#">logmux</a></h3>
+          <p class="entry-meta">Go</p>
+          <p>Lightweight log multiplexer that tails multiple services and interleaves output with color-coded prefixes. 800 lines of Go, no dependencies.</p>
+        </article>
+        <article class="entry">
+          <h3><a href="#">pocketq</a></h3>
+          <p class="entry-meta">Go · Postgres</p>
+          <p>Embeddable, Postgres-backed job queue for small projects that don&#39;t need Redis or RabbitMQ. One table, one dependency.</p>
+        </article>
+        <article class="entry">
+          <h3><a href="#">ratelimit</a></h3>
+          <p class="entry-meta">Go · Redis</p>
+          <p>Token-bucket rate limiter backed by Redis for multi-tenant APIs. Per-key limits, sliding windows, burst allowances.</p>
+        </article>
+        <article class="entry">
+          <h3><a href="#">sqldiff</a></h3>
+          <p class="entry-meta">Go · Postgres</p>
+          <p>Compares two database schemas and generates the migration SQL to go from one to the other. Handles tables, indexes, constraints.</p>
+        </article>
+        <article class="entry">
+          <h3><a href="#">httptap</a></h3>
+          <p class="entry-meta">Go</p>
+          <p>A reverse proxy that logs every request and response in HAR format for replay and debugging.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="https://github.com/shubham-chemate">GitHub</a> &middot;
+      <a href="https://linkedin.com/in/shubham-chemate">LinkedIn</a> &middot;
+      <a href="mailto:hello@example.com">Email</a>
+    </p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
