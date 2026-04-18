@@ -1,0 +1,264 @@
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+  --text: #1a1a1a;
+  --text-secondary: #3a3a3a;
+  --bg: #fafafa;
+  --surface: #fff;
+  --border: #e0e0e0;
+  --accent: #2a5ada;
+  --max-width: 720px;
+}
+
+/* Section palettes — light (single slate, accent varies) */
+body.s-work     { --bg: #e8eaed; --border: #cdd0d6; --accent: #8b6914; }
+body.s-projects { --bg: #e8eaed; --border: #cdd0d6; --accent: #1d4aa0; }
+body.s-oss      { --bg: #e8eaed; --border: #cdd0d6; --accent: #236b3a; }
+body.s-writeups { --bg: #e8eaed; --border: #cdd0d6; --accent: #a04a28; }
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #ddd;
+    --text-secondary: #aaa;
+    --bg: #1c1c1e;
+    --surface: #222;
+    --border: #2e2e30;
+    --accent: #6b9eff;
+  }
+
+  body {
+    background: #222224;
+  }
+
+  header {
+    background: #222224;
+  }
+
+  nav a:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  footer p,
+  footer a {
+    color: #555;
+  }
+
+  footer a:hover {
+    color: #777;
+  }
+
+  /* Section palettes — dark (single bg, accent varies) */
+  body.s-work     { --bg: #131315; --border: #2a2a2c; --accent: #d4b872; }
+  body.s-projects { --bg: #131315; --border: #2a2a2c; --accent: #7a9fd4; }
+  body.s-oss      { --bg: #131315; --border: #2a2a2c; --accent: #70b888; }
+  body.s-writeups { --bg: #131315; --border: #2a2a2c; --accent: #d4a488; }
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+    sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--surface);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--surface);
+  transition: transform 0.25s ease;
+}
+
+header.hidden {
+  transform: translateY(-100%);
+}
+
+/* Nav */
+nav {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+}
+
+nav a {
+  flex: 1;
+  font-family: "JetBrains Mono", monospace;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  padding: 1rem 0;
+  text-align: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+nav a:hover {
+  color: var(--text);
+  text-decoration: none;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+nav a.active {
+  color: var(--text);
+  font-weight: 600;
+  background: var(--bg);
+}
+
+/* Main */
+main {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  background: var(--bg);
+  flex: 1;
+}
+
+section {
+  margin-bottom: 3.5rem;
+}
+
+/* Typography */
+h1, h2, h3 {
+  font-family: "JetBrains Mono", monospace;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+p {
+  margin-bottom: 0.75rem;
+  color: var(--text-secondary);
+}
+
+section > p:last-child {
+  margin-bottom: 0;
+}
+
+/* Entries — flat list with dividers */
+.entries {
+  display: flex;
+  flex-direction: column;
+}
+
+.entry {
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.entry:first-child {
+  padding-top: 0;
+}
+
+.entry:last-child {
+  border-bottom: none;
+}
+
+.entry h3 a {
+  color: var(--text);
+}
+
+.entry h3 a:hover {
+  color: var(--accent);
+}
+
+.entry-meta {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.entry ul {
+  padding-left: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.entry li {
+  margin-bottom: 0.25rem;
+}
+
+.entry > *:last-child {
+  margin-bottom: 0;
+}
+
+/* Footer */
+footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+
+footer p {
+  font-size: 0.75rem;
+  color: #999;
+}
+
+footer a {
+  color: #999;
+}
+
+footer a:hover {
+  color: #666;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .entry {
+    padding: 1.25rem 0;
+  }
+}

@@ -1,0 +1,13 @@
+{{define "entries"}}{{range .}}
+        <article class="entry">
+          <h3>{{.Org}}</h3>
+          <p class="entry-meta">{{.Duration}} &middot; {{join .Tech " · "}}</p>
+          <p>{{.Problem}}</p>
+          {{if .Subproblems}}
+          <ul>
+            {{range .Subproblems}}<li>{{.}}</li>
+            {{end}}
+          </ul>
+          {{end}}
+        </article>{{end}}
+{{end}}

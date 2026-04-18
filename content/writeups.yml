@@ -1,0 +1,14 @@
+- title: Why We Moved Off Kafka (And Back)
+  summary: We replaced Kafka with a simpler Postgres-based queue. It worked great for 6 months, then it didn't.
+  link: "#"
+  date: "2024-11-02"
+
+- title: Debugging a 200ms Latency Spike at 2 AM
+  summary: A latency spike that only appeared between 2–4 AM, only on Tuesdays, only in one AZ. Here's how I found it.
+  link: "#"
+  date: "2024-08-17"
+
+- title: Stop Mocking Your Database
+  summary: Mocking the database gave us 100% pass rate and zero confidence. How we switched to testcontainers.
+  link: "#"
+  date: "2024-05-30"

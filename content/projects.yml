@@ -1,0 +1,29 @@
+- name: dbench
+  blurb: CLI for benchmarking SQL queries across Postgres, MySQL, and SQLite. Parameterized workloads, p50/p95/p99, comparison reports.
+  link: "#"
+  tech: [Go, Postgres]
+
+- name: logmux
+  blurb: Lightweight log multiplexer that tails multiple services and interleaves output with color-coded prefixes. 800 lines of Go, no dependencies.
+  link: "#"
+  tech: [Go]
+
+- name: pocketq
+  blurb: Embeddable, Postgres-backed job queue for small projects that don't need Redis or RabbitMQ. One table, one dependency.
+  link: "#"
+  tech: [Go, Postgres]
+
+- name: ratelimit
+  blurb: Token-bucket rate limiter backed by Redis for multi-tenant APIs. Per-key limits, sliding windows, burst allowances.
+  link: "#"
+  tech: [Go, Redis]
+
+- name: sqldiff
+  blurb: Compares two database schemas and generates the migration SQL to go from one to the other. Handles tables, indexes, constraints.
+  link: "#"
+  tech: [Go, Postgres]
+
+- name: httptap
+  blurb: A reverse proxy that logs every request and response in HAR format for replay and debugging.
+  link: "#"
+  tech: [Go]

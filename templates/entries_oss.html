@@ -1,0 +1,6 @@
+{{define "entries"}}{{range .}}
+        <article class="entry">
+          <h3><a href="{{.Link}}">{{.Project}} — {{.Contribution}}</a></h3>
+          <p class="entry-meta">{{.Date}}</p>
+        </article>{{end}}
+{{end}}
